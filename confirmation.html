@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Confirmation - eSakay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://via.placeholder.com/40x40/FFD700/000000?text=🏍️" alt="Motor-taxi logo" class="me-2">
+                eSakay
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fare-matrix">Fare Matrix</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Schedule</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#help">Help</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-warning text-dark ms-2" href="registration.html">Create Account</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Success Message -->
+                <div class="card shadow-lg border-0">
+                    <div class="card-body text-center p-5">
+                        <div class="mb-4">
+                            <div class="success-icon mx-auto" style="width: 100px; height: 100px; background: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-check text-white" style="font-size: 48px;"></i>
+                            </div>
+                        </div>
+                        
+                        <h1 class="display-5 fw-bold text-success mb-3">Account Created Successfully!</h1>
+                        <p class="lead text-muted mb-4">Welcome to eSakay! Your account has been successfully created and you're ready to book your first ride.</p>
+                        
+                        <!-- User Information Display -->
+                        <div class="alert alert-info text-start" id="userInfo">
+                            <h5 class="mb-3">Account Information:</h5>
+                            <div id="userDetails"></div>
+                        </div>
+                        
+                        <!-- Next Steps -->
+                        <div class="row mt-4">
+                            <div class="col-md-4 mb-3">
+                                <div class="card h-100">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-primary">Book Your First Ride</h5>
+                                        <p class="card-text">Use our fare calculator to estimate your trip cost.</p>
+                                        <a href="index.html" class="btn btn-primary">Calculate Fare</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="card h-100">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-success">View Fare Matrix</h5>
+                                        <p class="card-text">Check our rates and discounts available.</p>
+                                        <a href="index.html#fare-matrix" class="btn btn-success">View Rates</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="card h-100">
+                                    <div class="card-body">
+                                        <h5 class="card-title text-warning">Get Help</h5>
+                                        <p class="card-text">Need assistance? Contact our support team.</p>
+                                        <a href="index.html#help" class="btn btn-warning">Get Support</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Action Buttons -->
+                        <div class="mt-4">
+                            <a href="index.html" class="btn btn-primary btn-lg me-2">Go to Home</a>
+                            <button class="btn btn-outline-secondary btn-lg" onclick="window.print()">Print Confirmation</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Additional Information -->
+                <div class="card mt-4">
+                    <div class="card-header bg-primary text-white">
+                        <h4 class="mb-0">What's Next?</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <h5 class="text-primary">🎉 Benefits of Your Account</h5>
+                                <ul>
+                                    <li>Save your favorite locations</li>
+                                    <li>Track your ride history</li>
+                                    <li>Get exclusive discounts and promos</li>
+                                    <li>Faster booking process</li>
+                                    <li>24/7 customer support</li>
+                                </ul>
+                            </div>
+                            <div class="col-md-6">
+                                <h5 class="text-success">📱 Mobile App Coming Soon</h5>
+                                <p>Download our mobile app for:</p>
+                                <ul>
+                                    <li>Real-time GPS tracking</li>
+                                    <li>In-app payments</li>
+                                    <li>Push notifications</li>
+                                    <li>Offline mode support</li>
+                                    <li>Driver ratings and reviews</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Safety Reminders -->
+                <div class="alert alert-warning mt-4">
+                    <h5 class="alert-heading">🛡️ Safety Reminders</h5>
+                    <p class="mb-2">For your safety, please remember:</p>
+                    <ul class="mb-0">
+                        <li>Always verify the driver's details before boarding</li>
+                        <li>Share your ride details with family or friends</li>
+                        <li>Wear the provided helmet at all times</li>
+                        <li>Keep your belongings secure and visible</li>
+                        <li>Rate your driver to help improve our service</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>eSakay Motorcycle Taxi Service</h5>
+                    <p>Your trusted ride partner in the city</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Rhein Dylan Arandela | Grade 9-Emerald</p>
+                    <p class="mb-0">Source: <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" class="text-white">Bootstrap Documentation</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="proj.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Display user information from localStorage
+        window.onload = function() {
+            var userData = localStorage.getItem('user');
+            if (userData) {
+                var user = JSON.parse(userData);
+                var userDetails = document.getElementById('userDetails');
+                
+                userDetails.innerHTML = `
+                    <p><strong>Name:</strong> ${user.fullName}</p>
+                    <p><strong>Email:</strong> ${user.email}</p>
+                    <p><strong>Phone:</strong> ${user.phone}</p>
+                    <p><strong>Username:</strong> ${user.username}</p>
+                    <p><strong>User Type:</strong> ${user.userType.charAt(0).toUpperCase() + user.userType.slice(1)}</p>
+                    <p><strong>Account Status:</strong> <span class="badge bg-success">Active</span></p>
+                `;
+            } else {
+                // If no user data, redirect to registration
+                alert('No user data found. Please register first.');
+                window.location.href = 'registration.html';
+            }
+        };
+        
+        // Function to generate random confirmation number
+        function generateConfirmationNumber() {
+            var timestamp = Date.now();
+            var random = Math.floor(Math.random() * 1000);
+            return 'ESK-' + timestamp + '-' + random;
+        }
+        
+        // Function to show confirmation details
+        function showConfirmationDetails() {
+            var confirmationNumber = generateConfirmationNumber();
+            var currentDate = new Date().toLocaleDateString();
+            var currentTime = new Date().toLocaleTimeString();
+            
+            var details = `
+                <div class="alert alert-success">
+                    <h6>Confirmation Details:</h6>
+                    <p><strong>Confirmation Number:</strong> ${confirmationNumber}</p>
+                    <p><strong>Date Created:</strong> ${currentDate} at ${currentTime}</p>
+                    <p><strong>Status:</strong> <span class="badge bg-success">Active</span></p>
+                </div>
+            `;
+            var successCard = document.querySelector('.card-body');
+            var tempDiv = document.createElement('div');
+            tempDiv.innerHTML = details;
+            successCard.insertBefore(tempDiv.firstElementChild, successCard.children[1]);
+        }
+        window.addEventListener('load', showConfirmationDetails);
+    </script>
+</body>
+</html>

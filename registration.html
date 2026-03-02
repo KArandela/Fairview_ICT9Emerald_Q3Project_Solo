@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - eSakay</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://via.placeholder.com/40x40/FFD700/000000?text=🏍️" alt="Motor-taxi logo" class="me-2">
+                eSakay
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fare-matrix">Fare Matrix</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Schedule</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#help">Help</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-warning text-dark ms-2" href="registration.html">Create Account</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <div class="card shadow-lg">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h2 class="mb-0">Create Your eSakay Account</h2>
+                    </div>
+                    <div class="card-body p-4">
+                        <form id="registrationForm">
+                            <!-- Personal Information -->
+                            <h4 class="mb-3 text-primary">Personal Information</h4>
+                            
+                            <div class="mb-3">
+                                <label for="fullName" class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="fullName" placeholder="Enter your full name" required>
+                                <div class="error-message text-danger small mt-1" id="nameError" style="display: none;">Please enter your full name</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                                <div class="error-message text-danger small mt-1" id="emailError" style="display: none;">Please enter a valid email</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">Mobile Number *</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="Enter your mobile number" required>
+                                <div class="error-message text-danger small mt-1" id="phoneError" style="display: none;">Please enter a valid phone number</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="birthdate" class="form-label">Birth Date *</label>
+                                <input type="date" class="form-control" id="birthdate" required>
+                                <div class="error-message text-danger small mt-1" id="birthdateError" style="display: none;">Please enter your birth date</div>
+                            </div>
+                            
+                            <!-- Account Information -->
+                            <h4 class="mb-3 text-primary mt-4">Account Information</h4>
+                            
+                            <div class="mb-3">
+                                <label for="username" class="form-label">Username *</label>
+                                <input type="text" class="form-control" id="username" placeholder="Choose a username" required>
+                                <div class="error-message text-danger small mt-1" id="usernameError" style="display: none;">Please enter a username</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="password" class="form-label">Password *</label>
+                                <input type="password" class="form-control" id="password" placeholder="Create a password" required>
+                                <div class="error-message text-danger small mt-1" id="passwordError" style="display: none;">Password must be at least 6 characters</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="confirmPassword" class="form-label">Confirm Password *</label>
+                                <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm your password" required>
+                                <div class="error-message text-danger small mt-1" id="confirmPasswordError" style="display: none;">Passwords do not match</div>
+                            </div>
+                            
+                            <!-- User Type -->
+                            <h4 class="mb-3 text-primary mt-4">User Type</h4>
+                            
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="userType" id="regular" value="regular" checked>
+                                    <label class="form-check-label" for="regular">
+                                        Regular User
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="userType" id="senior" value="senior">
+                                    <label class="form-check-label" for="senior">
+                                        Senior Citizen (20% discount)
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="userType" id="pwd" value="pwd">
+                                    <label class="form-check-label" for="pwd">
+                                        PWD (20% discount)
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="userType" id="student" value="student">
+                                    <label class="form-check-label" for="student">
+                                        Student (20% discount)
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <!-- Terms and Conditions -->
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="terms" required>
+                                    <label class="form-check-label" for="terms">
+                                        I agree to the <a href="#" data-bs-toggle="modal" data-bs-target="#termsModal">Terms and Conditions</a> *
+                                    </label>
+                                </div>
+                                <div class="error-message text-danger small mt-1" id="termsError" style="display: none;">You must agree to the terms</div>
+                            </div>
+                            
+                            <!-- Submit Button -->
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-lg">Create Account</button>
+                            </div>
+                        </form>
+                        
+                        <div class="text-center mt-3">
+                            <p>Already have an account? <a href="index.html">Sign In</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Terms and Conditions Modal -->
+    <div class="modal fade" id="termsModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Terms and Conditions</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>1. Service Agreement</h6>
+                    <p>By using eSakay, you agree to our terms of service and privacy policy.</p>
+                    
+                    <h6>2. User Responsibilities</h6>
+                    <p>Users must provide accurate information and follow safety guidelines during rides.</p>
+                    
+                    <h6>3. Payment Terms</h6>
+                    <p>Fares are calculated based on distance and applicable discounts. Payment is required upon ride completion.</p>
+                    
+                    <h6>4. Discount Eligibility</h6>
+                    <p>Senior citizens, PWDs, and students must present valid identification to avail discounts.</p>
+                    
+                    <h6>5. Safety Guidelines</h6>
+                    <p>Always wear provided helmets and follow traffic laws. eSakay is not responsible for accidents.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary" onclick="acceptTerms()">I Agree</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>eSakay Motorcycle Taxi Service</h5>
+                    <p>Your trusted ride partner in the city</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Rhein Dylan Arandela | Grade 9-Emerald</p>
+                    <p class="mb-0">Source: <a href="https://getbootstrap.com/docs/5.3/getting-started/introduction/" target="_blank" class="text-white">Bootstrap Documentation</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="proj.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Registration form validation
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            var fullName = document.getElementById('fullName').value;
+            var email = document.getElementById('email').value;
+            var phone = document.getElementById('phone').value;
+            var birthdate = document.getElementById('birthdate').value;
+            var username = document.getElementById('username').value;
+            var password = document.getElementById('password').value;
+            var confirmPassword = document.getElementById('confirmPassword').value;
+            var terms = document.getElementById('terms').checked;
+            
+            // Reset error messages
+            hideAllErrors();
+            
+            var isValid = true;
+            
+            // Validate each field
+            if (fullName === '') {
+                showError('nameError');
+                isValid = false;
+            }
+            
+            if (!validateEmail(email)) {
+                showError('emailError');
+                isValid = false;
+            }
+            
+            if (!validatePhone(phone)) {
+                showError('phoneError');
+                isValid = false;
+            }
+            
+            if (birthdate === '') {
+                showError('birthdateError');
+                isValid = false;
+            }
+            
+            if (username === '') {
+                showError('usernameError');
+                isValid = false;
+            }
+            
+            if (password.length < 6) {
+                showError('passwordError');
+                isValid = false;
+            }
+            
+            if (password !== confirmPassword) {
+                showError('confirmPasswordError');
+                isValid = false;
+            }
+            
+            if (!terms) {
+                showError('termsError');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                localStorage.setItem('user', JSON.stringify({
+                    fullName: fullName,
+                    email: email,
+                    phone: phone,
+                    username: username,
+                    userType: document.querySelector('input[name="userType"]:checked').value
+                }));
+                
+                alert('Account created successfully! Redirecting to confirmation page...');
+                window.location.href = 'confirmation.html';
+            }
+        });
+        
+        function showError(errorId) {
+            document.getElementById(errorId).style.display = 'block';
+        }
+        
+        function hideAllErrors() {
+            var errors = document.querySelectorAll('.error-message');
+            errors.forEach(function(error) {
+                error.style.display = 'none';
+            });
+        }
+        
+        function acceptTerms() {
+            document.getElementById('terms').checked = true;
+            var modal = bootstrap.Modal.getInstance(document.getElementById('termsModal'));
+            modal.hide();
+        }
+    </script>
+</body>
+</html>
